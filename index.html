@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureGen | Advanced Password Tool</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="hero">
+        <div class="glass-card education-card">
+            <h1>Aniket Pathak</h1>
+            <p>Mastering Password Security</p>
+            <div class="arrow-down">^</div>
+        </div>
+    </section>
+
+   <section class="tips-section">
+    <div class="glass-card info-card-premium">
+        <h3 class="card-title">The Secret to Strength</h3>
+        <ul class="tips-list">
+            <li>
+                <span class="label">Length:</span> 
+                <span class="text">Aim for 12+ characters</span>
+            </li>
+            <li>
+                <span class="label">Variety:</span> 
+                <span class="text">Combine uppercase, lowercase, and numeric digits to baffle automated scripts.</span>
+            </li>
+            <li>
+                <span class="label">Symbols:</span> 
+                <span class="text">Inserting characters like !, &, or ? adds an extra shield against hackers.</span>
+            </li>
+        </ul>
+    </div>
+</section>
+
+    <section class="generator-section">
+        <div class="glass-card tool-card">
+            <h2>Generate Secure Password</h2>
+            
+            <div class="input-group">
+                <input type="text" id="password-display" readonly placeholder="P4ssw0rd!">
+                <button id="copy-btn">Copy</button>
+            </div>
+
+            <div class="strength-meter-wrapper">
+                <div id="strength-bar"></div>
+            </div>
+
+            <div class="controls">
+                <div class="slider-box">
+                    <span>Length: <b id="length-val">16</b></span>
+                    <input type="range" id="length-slider" min="8" max="32" value="16">
+                    <span>Strong</span>
+                </div>
+
+                <div class="checkbox-grid">
+                    <label class="cb-container">
+                        <input type="checkbox" id="uppercase" checked>
+                        <span class="custom-cb"></span> Uppercase
+                    </label>
+                    <label class="cb-container">
+                        <input type="checkbox" id="lowercase" checked>
+                        <span class="custom-cb"></span> Lowercase
+                    </label>
+                    <label class="cb-container">
+                        <input type="checkbox" id="numbers" checked>
+                        <span class="custom-cb"></span> Numbers
+                    </label>
+                    <label class="cb-container">
+                        <input type="checkbox" id="symbols" checked>
+                        <span class="custom-cb"></span> Symbols
+                    </label>
+                </div>
+            </div>
+
+            <button id="generate-btn">Generate Password</button>
+        </div>
+    </section>
+
+    <div id="toast">Copied to Clipboard!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
